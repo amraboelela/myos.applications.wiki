@@ -1,1 +1,1 @@
-Welcome to the myos.applications wiki!
+Welcome to the myos.android.applications wiki!
